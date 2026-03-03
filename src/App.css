@@ -1,0 +1,91 @@
+/* Fleet Management System - Global Styles */
+
+.login-background {
+    background-image: url('https://images.unsplash.com/photo-1677480808709-0d0d6088a33a?crop=entropy&cs=srgb&fm=jpg&q=85');
+    background-size: cover;
+    background-position: center;
+}
+
+/* Vehicle card left border colors */
+.vehicle-card-disponivel {
+    border-left: 4px solid #10b981;
+}
+
+.vehicle-card-manutencao {
+    border-left: 4px solid #f59e0b;
+}
+
+.vehicle-card-programado {
+    border-left: 4px solid #3b82f6;
+}
+
+.vehicle-card-bloqueado {
+    border-left: 4px solid #ef4444;
+}
+
+/* Status badge styles */
+.status-badge {
+    @apply inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium;
+}
+
+.status-disponivel {
+    @apply bg-emerald-100 text-emerald-800;
+}
+
+.status-manutencao {
+    @apply bg-amber-100 text-amber-800;
+}
+
+.status-programado {
+    @apply bg-blue-100 text-blue-800;
+}
+
+.status-bloqueado {
+    @apply bg-red-100 text-red-800;
+}
+
+/* Sidebar active state */
+.sidebar-item-active {
+    @apply bg-slate-800 text-white;
+}
+
+/* Table row hover */
+.table-row-hover:hover {
+    @apply bg-slate-50;
+}
+
+/* Card hover effect */
+.card-hover {
+    @apply transition-shadow duration-200;
+}
+
+.card-hover:hover {
+    @apply shadow-md;
+}
+
+/* Sector tags */
+.sector-tag {
+    @apply inline-flex items-center px-2 py-1 rounded text-xs font-medium bg-slate-100 text-slate-700;
+}
+
+/* Real-time indicator */
+.realtime-indicator {
+    @apply w-2 h-2 rounded-full bg-emerald-500 animate-pulse;
+}
+
+/* Form input focus */
+.input-focus:focus {
+    @apply ring-2 ring-slate-900 ring-offset-2;
+}
+
+/* Stat card number */
+.stat-number {
+    font-family: 'Barlow Condensed', sans-serif;
+    @apply text-4xl font-bold tracking-tight;
+}
+
+/* License plate style */
+.license-plate {
+    font-family: 'JetBrains Mono', monospace;
+    @apply text-lg font-medium tracking-wider;
+}
